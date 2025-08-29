@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{display: flex;
+justify-content: center;
+flex-direction: column;
+align-items: center;
+
+font-family: "Roboto", sans-serif;
+}
+        .imagem-bolo{
+            width: 700px;
+        object-fit: cover;
+        border-radius: 15px;
+        box-shadow: 10px 5px 5px black;
+        }
